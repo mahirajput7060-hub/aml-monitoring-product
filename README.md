@@ -10,9 +10,6 @@ Over 90% of AML alerts are false positive. Analysts waste hours reviewing harmle
 
 Cut false positives by 20% while keeping detection of truly suspicious cases.
 
-## Status
-
-In progress
 
 ## Status
 Product docs complete. Data build in progress.
