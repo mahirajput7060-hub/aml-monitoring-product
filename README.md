@@ -13,3 +13,12 @@ Cut false positives by 20% while keeping detection of truly suspicious cases.
 ## Status
 
 In progress
+
+## Status
+Product docs complete. Data build in progress.
+
+## Documents
+- [Personas and OKRs](docs/personas-and-okrs.md)
+- [PRD](docs/PRD.md)
+- [Roadmap](docs/roadmap.md)
+- [User stories and RICE](backlog/user-stories-and-rice.md)
