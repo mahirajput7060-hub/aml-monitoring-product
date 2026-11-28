@@ -40,5 +40,4 @@ Product discovery, PRD writing, user stories, RICE prioritisation,
 roadmapping, SQL (CTEs, window functions), Python, metric design.
 
 ## Status
-Product docs and experiment done. Dashboard and v2 experiment
-(look-back-only window) in progress.
+Product docs and experiment done. Power BI dashboard in progress.
