@@ -4,15 +4,16 @@ A product case study: how a Product Owner could cut false-positive
 AML alerts without missing real suspicious activity. Includes product
 documents and a SQL experiment on synthetic data.
 
-## Result (v1)
+## Result
 | Rule | Alerts | False-positive % | Detection % |
 |------|--------|------------------|-------------|
 | Old: amount >= 2500 | 4,944 | 91.9 | 50.0 |
-| New: risk score >= 50 | 1,036 | 24.1 | 98.3 |
+| New (v4, look-back only) | 933 | 28.0 | 84.0 |
 
-- False positives fell from 91.9% to 24.1%.
-- Detection rose from 50.0% to 98.3%.
-- Alert volume fell by about 79%.
+- False positives fell from 91.9% to 28.0%.
+- Detection rose from 50.0% to 84.0%.
+- Alert volume fell by about 81%.
+- Five rule versions tested; full trade-off in the experiment summary.
 
 > Synthetic data and a controlled simulation. The numbers show the
 > method, not real-world performance. See limitations in the summary.
