@@ -5,14 +5,14 @@ WITH windowed AS (
   FROM txn
   WINDOW w AS (
     PARTITION BY customer_id ORDER BY txn_time
-    RANGE BETWEEN INTERVAL 1 DAY PRECEDING AND INTERVAL 1 DAY FOLLOWING)
+    RANGE BETWEEN INTERVAL 1 DAY PRECEDING AND CURRENT ROW)
 ),
 scored AS (
   SELECT *,
     (CASE WHEN amount >= 5000  THEN 30 ELSE 0 END)
   + (CASE WHEN amount >= 10000 THEN 20 ELSE 0 END)
   + (CASE WHEN country IN ('IR','KP','SY','MM','AF') THEN 40 ELSE 0 END)
-  + (CASE WHEN txn_count_24h >= 5 AND total_24h >= 5000 THEN 50 ELSE 0 END)
+  + (CASE WHEN txn_count_24h >= 4 AND total_24h >= 4000 THEN 50 ELSE 0 END)
     AS risk_score
   FROM windowed
 ),
